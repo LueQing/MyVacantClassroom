@@ -1,15 +1,16 @@
 {
-  "version": "0.3.0",
-  "versionCode": 9,
+  "version": "0.4.0",
+  "versionCode": 10,
   "changelog": [
-    "新增可跳过的首次使用引导，清楚标记模拟数据。教务登录成功后自动查询。",
-    "支持现在、下一节等快捷选时，也可以点选起止节或长按拖选。",
-    "首页突出首选教室的位置和可用时间，支持一键收藏、按星期设置推荐偏好和备份收藏。",
-    "设置新增隐私说明与反馈入口，清零推荐偏好会保留收藏、颜色和备注。"
+    "首页新增天蓝主题，首选教室直接显示备注和全天空闲时间条，支持列表与紧凑网格。",
+    "快捷选时、周课表和日课表可切换。按高亮提示选择起止节，确认后应用，取消保留原时段。",
+    "在教室详情直接编辑备注、标记色和每周推荐偏好，在我的教室中筛选收藏。",
+    "新增桌面小组件内容预览。下载更新可优先选择 AtomGit 或 GitHub，失败时自动尝试备用渠道。",
+    "教务网站记住登录且无需额外验证时，尝试自动继续登录。"
   ],
-  "sha256": "ec65af186ee16d4df43b9fc70ca6ca18655f4548a22f1dcc7e096dbcb395374e",
+  "sha256": "b2ff6deadf841d5fcfdf24c09664ae071572575bddd1c6b34ce6fc5808d7ac38",
   "downloads": {
-    "atomgit": "https://atomgit.com/LueQing/MyVacantClassroom/releases/download/v0.3.0/MyVacantClassroom-0.3.0.apk",
-    "github": "https://github.com/LueQing/MyVacantClassroom/releases/download/v0.3.0/MyVacantClassroom-0.3.0.apk"
+    "atomgit": "https://atomgit.com/LueQing/MyVacantClassroom/releases/download/v0.4.0/MyVacantClassroom-0.4.0.apk",
+    "github": "https://github.com/LueQing/MyVacantClassroom/releases/download/v0.4.0/MyVacantClassroom-0.4.0.apk"
   }
 }
