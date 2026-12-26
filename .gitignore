@@ -1,0 +1,6 @@
+# Only track public release documents and the update manifest.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/version.json
